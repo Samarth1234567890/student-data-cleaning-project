@@ -1,0 +1,61 @@
+Order_ID,Order_Date,Category,Product,Region,Sales,Quantity,Discount,Profit
+1001,2025-01-01,Electronics,Laptop,North,1426,4,2,202
+1002,2025-01-03,Electronics,Keyboard,South,2028,1,0,273
+1003,2025-01-05,Electronics,Keyboard,West,1114,12,12,258
+1004,2025-01-07,Clothing,Hoodie,South,2713,5,15,702
+1005,2025-01-09,Home,Lamp,East,1438,3,2,392
+1006,2025-01-11,Electronics,Laptop,East,1856,2,5,474
+1007,2025-01-13,Electronics,Mouse,West,2181,9,0,601
+1008,2025-01-15,Electronics,Keyboard,East,1500,11,10,392
+1009,2025-01-17,Clothing,Sweater,East,584,1,12,91
+1010,2025-01-19,Electronics,Smartphone,East,713,7,5,137
+1011,2025-01-21,Clothing,Jacket,North,1755,4,12,285
+1012,2025-01-23,Clothing,Shoes,South,1302,3,8,235
+1013,2025-01-25,Groceries,Rice Bag,East,1238,1,15,211
+1014,2025-01-27,Electronics,Smartphone,West,2623,12,5,403
+1015,2025-01-29,Home,Shelf,East,2179,3,5,310
+1016,2025-01-31,Home,Fan,South,1935,6,2,540
+1017,2025-02-02,Home,Chair,West,492,2,2,108
+1018,2025-02-04,Electronics,Monitor,North,1863,10,8,381
+1019,2025-02-06,Electronics,Mouse,North,2499,5,15,556
+1020,2025-02-08,Groceries,Tea Pack,East,947,8,0,258
+1021,2025-02-10,Clothing,Shoes,South,735,11,5,187
+1022,2025-02-12,Clothing,Jacket,North,961,9,15,257
+1023,2025-02-14,Groceries,Tea Pack,East,379,2,5,98
+1024,2025-02-16,Clothing,T-Shirt,West,1286,10,0,171
+1025,2025-02-18,Electronics,Keyboard,South,815,3,12,159
+1026,2025-02-20,Groceries,Pulses,South,2784,7,2,747
+1027,2025-02-22,Groceries,Tea Pack,West,2961,6,8,781
+1028,2025-02-24,Electronics,Smartphone,South,1220,2,5,150
+1029,2025-02-26,Clothing,T-Shirt,North,590,12,12,76
+1030,2025-02-28,Electronics,Tablet,West,590,9,2,97
+1031,2025-03-02,Clothing,Shoes,South,841,12,10,178
+1032,2025-03-04,Home,Curtains,East,1079,2,0,243
+1033,2025-03-06,Home,Curtains,North,2212,12,0,503
+1034,2025-03-08,Electronics,Monitor,West,1689,2,2,254
+1035,2025-03-10,Clothing,Hoodie,North,1051,5,8,168
+1036,2025-03-12,Home,Fan,North,701,1,12,196
+1037,2025-03-14,Electronics,Smartphone,West,981,7,8,193
+1038,2025-03-16,Electronics,Smartphone,West,1852,1,8,300
+1039,2025-03-18,Groceries,Tea Pack,South,2576,11,12,509
+1040,2025-03-20,Groceries,Oil Pack,East,539,10,12,111
+1041,2025-03-22,Electronics,Laptop,South,2692,8,10,719
+1042,2025-03-24,Electronics,Keyboard,South,628,3,0,135
+1043,2025-03-26,Home,Chair,North,2633,4,10,566
+1044,2025-03-28,Home,Shelf,East,2690,10,10,458
+1045,2025-03-30,Clothing,Sweater,East,1586,4,5,290
+1046,2025-04-01,Home,Lamp,North,597,1,8,130
+1047,2025-04-03,Electronics,Keyboard,East,1173,9,5,165
+1048,2025-04-05,Electronics,Smartphone,East,1813,5,2,344
+1049,2025-04-07,Electronics,Mouse,South,2571,5,12,351
+1050,2025-04-09,Groceries,Rice Bag,East,738,12,10,106
+1051,2025-04-11,Clothing,Sweater,East,1704,4,12,377
+1052,2025-04-13,Home,Lamp,East,508,2,12,95
+1053,2025-04-15,Electronics,Laptop,South,1666,3,12,461
+1054,2025-04-17,Home,Fan,South,2051,9,0,282
+1055,2025-04-19,Electronics,Tablet,North,2685,9,2,506
+1056,2025-04-21,Groceries,Sugar,North,463,6,2,106
+1057,2025-04-23,Groceries,Pulses,South,1964,10,12,284
+1058,2025-04-25,Clothing,Jeans,East,1988,1,2,472
+1059,2025-04-27,Home,Shelf,North,1316,5,2,323
+1060,2025-04-29,Home,Chair,West,2227,4,2,558
